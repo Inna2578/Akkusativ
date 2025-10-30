@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Akkusativ Trainer</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <div id="app">
+    <div id="menu" class="screen active">
+      <h1>Akkusativ Trainer 🇩🇪</h1>
+      <button onclick="startMode('articles')">Подставить артикль</button>
+      <button onclick="startMode('translate')">Перевести предложения</button>
+      <button onclick="closeApp()">Закрыть приложение</button>
+    </div>
+
+    <div id="cards" class="screen">
+      <div id="card" class="card" onclick="flipCard()">
+        <div class="front"></div>
+        <div class="back"></div>
+      </div>
+      <div class="controls">
+        <button onclick="prevCard()">←</button>
+        <button onclick="nextCard()">→</button>
+        <button onclick="shuffleCards()">Перемешать</button>
+        <button onclick="goHome()">В меню</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
